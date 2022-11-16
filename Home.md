@@ -1,1 +1,11 @@
-Welcome to the GreenFortress wiki!
+## Green Fortress
+
+>鋼ノ城ニ　命一ツ
+
+>我通ル道ニ　雷一ツ
+
+>妾ノ下ニハ　葬華ノ花
+
+>消エル灯ニ　捧ゲマショウ
+
+>空ノ主ニ捧ゲマショウ
